@@ -17,6 +17,8 @@
 
 I’m **Sushil**, a computer science student in Nepal. I write Python, JavaScript, and Java, and I’m learning how to build AI applications that hold up when someone tries them with their own words, data, or questions.
 
+I build [AltStack](https://altstack.space/), a directory of software alternatives with provider-checked pricing and practical setup guides.
+
 One question behind my interest in AI is simple: **what happens when a tool built around English meets a student who asks the same question in Nepali?** Here’s a small example you can try right on this page.
 
 <p>
