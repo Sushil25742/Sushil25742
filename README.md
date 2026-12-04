@@ -19,6 +19,8 @@ I’m **Sushil**, a computer science student in Nepal. I write Python, JavaScrip
 
 I build [AltStack](https://altstack.space/), a directory of software alternatives with provider-checked pricing and practical setup guides.
 
+If you are replacing a tool, use my [software migration checklist](https://altstack.space/blog/how-to-test-a-free-software-alternative) to check free-plan limits, data exports, permissions, and rollback before switching.
+
 One question behind my interest in AI is simple: **what happens when a tool built around English meets a student who asks the same question in Nepali?** Here’s a small example you can try right on this page.
 
 <p>
