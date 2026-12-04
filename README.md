@@ -9,7 +9,7 @@
   width="100%"
   alt="A panoramic view across the Himalayas from Poon Hill in Nepal, with Dhaulagiri to the left and Annapurna to the right."
 />
-<sub>Poon Hill, Nepal &nbsp;·&nbsp; Dhaulagiri and Annapurna &nbsp;·&nbsp; <a href="https://commons.wikimedia.org/wiki/File:PanoAnnapurana.JPG">James Heilman</a> / <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></sub>
+
 
 <br />
 
