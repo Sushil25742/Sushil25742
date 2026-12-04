@@ -1,6 +1,6 @@
 <h1>Sushil Kumar Sah <img src="https://flagcdn.com/w40/np.png" width="22" alt="Nepal" /></h1>
 
-**Computer science student at Xavier International College · Aspiring AI engineer**
+**Aspiring AI engineer**
 
 [Browse my work](https://github.com/Sushil25742?tab=repositories) &nbsp; / &nbsp; [Kaggle](https://www.kaggle.com/sushil1j) &nbsp; / &nbsp; [LinkedIn](https://www.linkedin.com/in/sushil-sah-740a6b416/)
 
